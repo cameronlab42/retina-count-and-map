@@ -18,6 +18,10 @@ CellCount (cell finding) and RetinaMap (reconstruction and maps).
 Pictures can be .tif, .czi, .lif or .png. Each retina is saved in its own `<picture>_retina` folder next to the
 picture. The original picture is not changed.
 
+## User manual
+
+Read the [user manual](docs/USER_MANUAL.md) online, or download it as a [PDF](docs/Retina_Count_and_Map_User_Manual.pdf).
+
 ## Start the app
 
 You need Python 3.11 to 3.13 from [python.org](https://www.python.org/downloads/) (3.13 suggested).

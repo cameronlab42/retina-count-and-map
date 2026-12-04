@@ -32,3 +32,4 @@ experiment_cache/
 results/
 # Documents (manual shows unpublished data)
 *.pdf
+!docs/Retina_Count_and_Map_User_Manual.pdf
