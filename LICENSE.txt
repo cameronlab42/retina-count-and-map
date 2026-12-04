@@ -1,0 +1,28 @@
+Retina Count and Map - cell counting, retina reconstruction and density maps
+Copyright (c) 2026 the Retina Count and Map authors.
+
+Retina Count and Map (which includes CellCount and RetinaMap) contains a Python translation ("port") of the reconstruction algorithm of Retistruct
+(https://github.com/davidcsterratt/retistruct, version 0.8.2), Copyright (c) David C. Sterratt and
+contributors, which is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0
+International licence (CC BY-NC-SA 4.0). The port was changed from the original: it is written in
+Python instead of R, has a new user interface, an ImageJ import step, and a cell-density heatmap.
+
+Retina Count and Map as a whole is therefore licensed under the same licence:
+
+    Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+    https://creativecommons.org/licenses/by-nc-sa/4.0/
+    Full legal text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+In short, you may share and adapt Retina Count and Map provided that you
+  * give appropriate credit to Retistruct and Retina Count and Map and indicate if changes were made,
+  * do not use it for commercial purposes, and
+  * distribute any adapted version under the same licence.
+
+Please cite Retistruct in any publication that uses Retina Count and Map:
+  Sterratt DC, Lyngholm D, Willshaw DJ, Thompson ID (2013) Standard anatomical and visual space for
+  the mouse retina: computational reconstruction and transformation of flattened retinae with the
+  Retistruct package. PLoS Comput Biol 9(2): e1002921. https://doi.org/10.1371/journal.pcbi.1002921
+
+Third-party software used by Retina Count and Map (installed separately by pip) keeps its own licence. In
+particular the "triangle" package wraps J. R. Shewchuk's Triangle mesh generator, which may not be
+used commercially without permission from its author (the same library is used by Retistruct).

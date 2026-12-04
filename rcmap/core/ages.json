@@ -1,0 +1,14 @@
+{
+  "_about": "Rim angle (degrees from the optic pole) by age, mouse. Published rows: Sterratt et al. 2013 PLoS Comput Biol 9:e1002921, Table 1 (mean of 4 eyes; rim angle = 90 + asin(2h/D - 1)). The adult default 111.5 is the app's standard value (Table 1 P64 = 111.56). Ages over P64 are treated as Adult.",
+  "rows": [
+    {"age_days": 0, "rim_deg": 127.13, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 2, "rim_deg": 131.20, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 4, "rim_deg": 130.58, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 6, "rim_deg": 127.02, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 8, "rim_deg": 125.31, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 12, "rim_deg": 126.03, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 16, "rim_deg": 117.10, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 22, "rim_deg": 115.57, "source": "Sterratt 2013 Table 1"},
+    {"age_days": 64, "rim_deg": 111.5, "source": "Sterratt 2013 Table 1 (111.56); app adult default 111.5"}
+  ]
+}

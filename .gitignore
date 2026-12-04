@@ -1,0 +1,34 @@
+# Python and Mac
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.app/
+# Old installers, archives
+_install files*/
+*.tgz
+*.tar
+*.zip
+# Personal paths
+local_paths.json
+# Trained cell models, images and retina data
+models/
+*.ccmodel
+*.tif
+*.tiff
+*.czi
+*.lif
+*.npy
+*.npz
+*.roi
+*.asc
+*_retina/
+*_cellcount*/
+RetinaMap_*/
+retinamap_*/
+experiment_cache/
+results/
+# Documents (manual shows unpublished data)
+*.pdf
