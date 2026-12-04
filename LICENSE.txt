@@ -1,5 +1,5 @@
 Retina Count and Map - cell counting, retina reconstruction and density maps
-Copyright (c) 2026 the Retina Count and Map authors.
+Copyright (c) 2026 Morven Cameron.
 
 Retina Count and Map (which includes CellCount and RetinaMap) contains a Python translation ("port") of the reconstruction algorithm of Retistruct
 (https://github.com/davidcsterratt/retistruct, version 0.8.2), Copyright (c) David C. Sterratt and

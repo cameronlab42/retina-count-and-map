@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the Retistruct paper."
+title: "Retina Count and Map"
+type: software
+version: 0.5.6
+date-released: 2026-12-04
+license: CC-BY-NC-SA-4.0
+repository-code: "https://github.com/cameronlab42/retina-count-and-map"
+authors:
+  - family-names: Cameron
+    given-names: Morven
+references:
+  - type: article
+    title: "Standard anatomical and visual space for the mouse retina: computational reconstruction and transformation of flattened retinae with the Retistruct package"
+    authors:
+      - family-names: Sterratt
+        given-names: "David C."
+      - family-names: Lyngholm
+        given-names: Daniel
+      - family-names: Willshaw
+        given-names: "David J."
+      - family-names: Thompson
+        given-names: "Ian D."
+    journal: "PLoS Computational Biology"
+    year: 2013
+    volume: 9
+    issue: 2
+    start: e1002921
+    doi: 10.1371/journal.pcbi.1002921

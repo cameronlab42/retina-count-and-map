@@ -44,7 +44,7 @@ No retina images, data or trained cell models are included. See [CHANGELOG.md](C
 ## Licence and citation
 
 [CC BY-NC-SA 4.0](LICENSE.txt): non-commercial use, with credit, shared under the same licence. The reconstruction
-is a Python port of [Retistruct](https://github.com/davidcsterratt/retistruct). Please cite:
+is a Python port of [Retistruct](https://github.com/davidcsterratt/retistruct). See [HOW_TO_CITE.md](HOW_TO_CITE.md). Please cite the app and:
 
 > Sterratt DC, Lyngholm D, Willshaw DJ, Thompson ID (2013). Standard anatomical and visual space for the mouse
 > retina: computational reconstruction and transformation of flattened retinae with the Retistruct package.
